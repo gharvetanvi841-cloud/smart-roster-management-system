@@ -1,0 +1,135 @@
+
+.availability-page {
+  width: 100%;
+}
+
+.availability-heading {
+  margin-bottom: 25px;
+}
+
+.availability-heading h2 {
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.availability-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.availability-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.availability-card,
+.availability-form,
+.availability-table {
+  background: white;
+  padding: 23px;
+  border-radius: 12px;
+  border: 1px solid #e9eaf0;
+}
+
+.availability-card span {
+  color: #777;
+  font-size: 14px;
+}
+
+.availability-card h2 {
+  font-size: 27px;
+  margin-top: 12px;
+  color: #292b45;
+}
+
+.availability-form {
+  margin-bottom: 25px;
+}
+
+.availability-form h3,
+.availability-table h3 {
+  margin-bottom: 22px;
+  color: #292b45;
+}
+
+.availability-fields {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.availability-fields label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.availability-fields select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dedfe7;
+  border-radius: 7px;
+  background: white;
+}
+
+.availability-save {
+  margin-top: 22px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 7px;
+  background: #6254d9;
+  color: white;
+  cursor: pointer;
+}
+
+.availability-table {
+  overflow: hidden;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.availability-table table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.availability-table th,
+.availability-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+.availability-table th {
+  background: #f8f8fc;
+  color: #666;
+}
+
+.availability-status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.availability-status.available {
+  background: #e5f8ee;
+  color: #16834b;
+}
+
+.availability-status.unavailable {
+  background: #ffeded;
+  color: #d33b3b;
+}
+
+@media (max-width: 700px) {
+  .availability-stats,
+  .availability-fields {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,258 @@
+
+/* RosterIQ - Professional Roster Design */
+
+.roster-page {
+  color: #292b45;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.roster-page .panel {
+  background: #ffffff;
+  border: 1px solid #e8e9f1;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(30, 35, 80, 0.035);
+  min-width: 0;
+}
+
+.roster-page h3 {
+  color: #252744;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.roster-page p {
+  color: #85869b;
+  font-size: 13px;
+}
+
+/* Generator */
+
+.roster-controls {
+  display: flex;
+  align-items: end;
+  gap: 18px;
+  flex-wrap: wrap;
+  background: #fafaff;
+  border: 1px solid #ececf5;
+  padding: 22px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.roster-controls div {
+  display: grid;
+  gap: 9px;
+}
+
+.roster-controls label {
+  color: #555773;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.roster-page select {
+  min-width: 150px;
+  padding: 11px 13px;
+  border: 1px solid #dedfec;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #343650;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.roster-page select:focus {
+  border-color: #6254d9;
+  box-shadow: 0 0 0 3px rgba(98, 84, 217, 0.10);
+}
+
+.roster-page button {
+  font-family: inherit;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.roster-page .primary-btn {
+  background: #6254d9;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 19px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.roster-page .primary-btn:hover:not(:disabled) {
+  background: #5143c5;
+  transform: translateY(-1px);
+}
+
+.roster-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Approval section */
+
+.roster-approval {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  padding: 16px 18px;
+  border: 1px solid #ececf5;
+  border-radius: 10px;
+  background: #fafaff;
+  color: #555773;
+  font-size: 14px;
+}
+
+.roster-approval strong {
+  color: #6254d9;
+  margin-left: 5px;
+}
+
+/* Statistics */
+
+.roster-page .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.roster-page .stat-card {
+  background: #ffffff;
+  border: 1px solid #e8e9f1;
+  border-radius: 13px;
+  padding: 21px;
+  min-width: 0;
+  box-shadow: 0 3px 12px rgba(30, 35, 80, 0.035);
+}
+
+.roster-page .stat-card span {
+  display: block;
+  color: #777991;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.roster-page .stat-card h2 {
+  margin-top: 12px;
+  color: #292b45;
+  font-size: 29px;
+  font-weight: 700;
+}
+
+/* Filters */
+
+.roster-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  margin: 20px 0;
+}
+
+.roster-filters select {
+  width: 100%;
+  min-width: 0;
+}
+
+.roster-page .text-btn {
+  color: #6254d9;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.roster-page .text-btn:hover {
+  color: #4132bd;
+}
+
+.roster-page .table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+  border: 1px solid #ececf2;
+  border-radius: 10px;
+}
+
+.roster-page table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.roster-page th {
+  background: #f6f6fc;
+  color: #555773;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.35px;
+  padding: 15px 14px;
+  white-space: nowrap;
+}
+
+.roster-page td {
+  padding: 14px;
+  border-bottom: 1px solid #eeeeF4;
+  color: #55566f;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.roster-page tbody tr:hover {
+  background: #fafaff;
+}
+
+.roster-page tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+  .roster-page .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .roster-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .roster-page .stats-grid,
+  .roster-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .roster-page .panel {
+    padding: 16px;
+  }
+
+  .roster-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .roster-controls select,
+  .roster-controls button {
+    width: 100%;
+  }
+
+  .roster-approval {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

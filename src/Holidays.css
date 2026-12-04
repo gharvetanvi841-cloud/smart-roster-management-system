@@ -1,0 +1,87 @@
+.holidays-page h2 {
+  color: #292b45;
+  margin-bottom: 8px;
+}
+
+.holidays-page > p {
+  color: #777;
+  margin-bottom: 24px;
+}
+
+.holiday-count,
+.holiday-form,
+.holiday-list {
+  background: white;
+  padding: 22px;
+  border: 1px solid #e9eaf0;
+  border-radius: 12px;
+  margin-bottom: 22px;
+}
+
+.holiday-count {
+  max-width: 280px;
+}
+
+.holiday-count span {
+  color: #777;
+  font-size: 14px;
+}
+
+.holiday-count h2 {
+  margin-top: 12px;
+}
+
+.holiday-form {
+  display: grid;
+  gap: 12px;
+  max-width: 650px;
+}
+
+.holiday-form h3,
+.holiday-list h3 {
+  color: #292b45;
+  margin-bottom: 10px;
+}
+
+.holiday-form label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.holiday-form input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dedfe7;
+  border-radius: 7px;
+}
+
+.holiday-form button,
+.holiday-list button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #6254d9;
+  color: white;
+  cursor: pointer;
+}
+
+.holiday-list {
+  overflow-x: auto;
+}
+
+.holiday-list table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.holiday-list th,
+.holiday-list td {
+  padding: 13px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+.holiday-list th {
+  background: #f8f8fc;
+}
